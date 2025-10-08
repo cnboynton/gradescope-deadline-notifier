@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Job label - must be unique -->
+    <key>Label</key>
+    <string>com.gradescope.notifier</string>
+    
+    <!-- Path to Python and script -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/Users/chesterboynton/Desktop/pers/gradescope-deadline-notifier/notify-deadline.py</string>
+    </array>
+    
+    <!-- Run daily at 8:00 AM -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>8</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+    
+    <!-- Working directory -->
+    <key>WorkingDirectory</key>
+    <string>/Users/chesterboynton/Desktop/pers/gradescope-deadline-notifier</string>
+    
+    <!-- Log output -->
+    <key>StandardOutPath</key>
+    <string>/Users/chesterboynton/Desktop/pers/gradescope-deadline-notifier/logs/output.log</string>
+    
+    <key>StandardErrorPath</key>
+    <string>/Users/chesterboynton/Desktop/pers/gradescope-deadline-notifier/logs/error.log</string>
+    
+    <!-- Run even if no user is logged in -->
+    <key>RunAtLoad</key>
+    <false/>
+</dict>
+</plist>
+
